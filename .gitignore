@@ -1,0 +1,16 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+workmateVenv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Переменные окружения (пароли, ключи)
+.env
